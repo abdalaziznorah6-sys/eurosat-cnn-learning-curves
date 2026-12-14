@@ -72,9 +72,9 @@ The most common confusion was **Herbaceous Vegetation → Permanent Crop**, like
 
 | File | Description |
 |---|---|
-| `notebook.ipynb` | Full experiment code (Google Colab) |
-| `report.pdf` | Final report |
-| `presentation.pptx` | Project presentation |
+| `EuroSAT.ipynb` | Full experiment code (Google Colab) |
+| `462_CNN_Report.pdf` | Final report |
+| `CNN_presentation.pptx` | Project presentation |
 
 ## Team
 
